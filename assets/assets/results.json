@@ -1,0 +1,32 @@
+{
+  "yoy": [
+    {
+      "yr": "2023",
+      "rev": 112584150,
+      "yoy_pct": NaN
+    },
+    {
+      "yr": "2024",
+      "rev": 124140270,
+      "yoy_pct": 10.3
+    },
+    {
+      "yr": "2025",
+      "rev": 138585870,
+      "yoy_pct": 11.6
+    }
+  ],
+  "backtest_mape": {
+    "holt_winters_mape": 5.288746550154945,
+    "seasonal_naive_mape": 9.418312930538281
+  },
+  "top_city": "Cairo",
+  "forecast_next_6m_M_EGP": [
+    10.2,
+    10.12,
+    11.84,
+    12.21,
+    13.03,
+    12.98
+  ]
+}
